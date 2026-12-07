@@ -81,17 +81,15 @@ The following quotes inspired the creation of these analyzers:
 >
 > [Go Code Review Comments, go.dev](https://go.dev/wiki/CodeReviewComments#interfaces)
 
-
 > "Don’t export any interfaces until you have to."
 >
-> [Interface pollution in Go, rakyll.org](https://rakyll.org/interface-pollution/)
-
+> [Concrete first, abstract later, rakyll.org](https://rakyll.org/concrete-first-abstract-later/)
 
 > "The use of interfaces when they are not necessary is called interface pollution."
 > 
 > [Avoid Interface Pollution, ardanlabs.com](https://www.ardanlabs.com/blog/2016/10/avoid-interface-pollution.html)
 
-> "Go interfaces generally belong in the package that consumes values of the interface type, not a package that implements the interface type."
+> "The consumer of the interface should define it (not the package implementing the interface), ensuring it includes only the methods they actually use."
 >
 > [Go Style Decisions, google.github.io](https://google.github.io/styleguide/go/decisions#interfaces)
 
